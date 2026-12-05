@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796494786|5376669';
+const CACHE_VERSION = '1796495651|4479314';
 /** @type {string} */
 const CACHE_PREFIX = 'CHEESE PANIC!-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
